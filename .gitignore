@@ -1,0 +1,19 @@
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+credentials.json
+
+# Local development artifacts
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
